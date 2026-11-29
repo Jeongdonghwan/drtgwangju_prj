@@ -10,7 +10,7 @@ export const BRAND_EN = 'DOROTHY PET';
 export const LINKS = {
   home: 'https://dorothypet.co.kr/',
   franchise: 'https://dorothypet.co.kr/franchise',
-  kakao: 'http://pf.kakao.com/_AxjExkb',
+  kakao: 'https://open.kakao.com/o/sJ3jYw1g',
   instagram: 'https://www.instagram.com/dorothypet_puppy',
   youtube: 'https://www.youtube.com/channel/UCYJaxE_5nCmSgZt9J9TSkcQ',
   blog: 'https://blog.naver.com/dorothypet37',
